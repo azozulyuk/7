@@ -45,7 +45,6 @@ namespace seneca {
         std::ostream& title(std::ostream& ostr = std::cout) const;
     };
 
-    // operators (REQUIRED for your main.cpp)
     std::ostream& operator<<(std::ostream& ostr, const Professor& P);
     std::istream& operator>>(std::istream& istr, Professor& P);
 
